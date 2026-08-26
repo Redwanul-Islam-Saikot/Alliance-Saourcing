@@ -2,10 +2,10 @@ import { Link } from "react-router";
 
 const navLinks = [
   { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
-  { label: "Buying House", href: "/buying-house" },
-  { label: "Factory & Machinery", href: "/factory-machinery" },
-  { label: "Global Partners", href: "/global-partners" },
+  { label: "About Us", href: "#" },
+  { label: "Buying House", href: "#" },
+  { label: "Factory & Machinery", href: "#" },
+  { label: "Global Partners", href: "#" },
 ];
 
 export default function Navbar() {
